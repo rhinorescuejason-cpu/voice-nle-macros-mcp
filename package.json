@@ -1,0 +1,35 @@
+{
+  "name": "voice-nle-macros-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency MIT MCP server & CLI for OpenAI Skydive, Freefall & Opensky voice video editing — compiles natural-language voice commands into deterministic Premiere Pro, DaVinci Resolve, CapCut & Final Cut Pro shortcut macros with safety guards.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "voice-nle-macros-mcp": "./bin/voice-nle-macros-mcp.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "openai-skydive",
+    "freefall",
+    "opensky",
+    "premiere-pro",
+    "davinci-resolve",
+    "capcut",
+    "final-cut-pro",
+    "voice-video-editing",
+    "accessibility",
+    "computer-use",
+    "video-editing"
+  ],
+  "homepage": "https://shortscutai.com/compare/openai-skydive-premiere-pro-vs-freefall-opensky",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhinorescuejason-cpu/voice-nle-macros-mcp.git"
+  }
+}

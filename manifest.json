@@ -1,0 +1,31 @@
+{
+  "manifest_version": "0.2",
+  "name": "voice-nle-macros-mcp",
+  "display_name": "Voice NLE Macros MCP (Premiere, Resolve, CapCut & FCPX)",
+  "version": "0.1.0",
+  "description": "Voice-to-shortcut NLE macros for Premiere, Resolve, CapCut & FCPX (Skydive/Freefall/Opensky).",
+  "author": {
+    "name": "ShortsCutAI",
+    "url": "https://shortscutai.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhinorescuejason-cpu/voice-nle-macros-mcp"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/voice-nle-macros-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/voice-nle-macros-mcp.mjs", "--mcp"]
+    }
+  },
+  "tools": [
+    { "name": "translate_voice_edit_command", "description": "Translate spoken video editing commands into deterministic Premiere/Resolve/CapCut/FCPX shortcuts" },
+    { "name": "get_nle_shortcut_pack", "description": "Return OS-specific NLE keyboard shortcut packs for desktop voice agents" },
+    { "name": "build_skydive_voice_script", "description": "Compile ordered editing goals into checkpoint-safe Skydive/Freefall/Opensky macro scripts" },
+    { "name": "audit_voice_edit_safety", "description": "Audit voice editing macro sequences for destructive timeline risks before running" },
+    { "name": "recommend_voice_vs_edl_handoff", "description": "Decide when to use voice desktop control vs deterministic EDL/FFmpeg MCP pipelines" }
+  ]
+}
