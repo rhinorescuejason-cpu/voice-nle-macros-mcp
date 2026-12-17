@@ -1,6 +1,7 @@
 # Voice NLE Macros MCP (`voice-nle-macros-mcp`)
 
 [![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/rhinorescuejason-cpu/voice-nle-macros-mcp?style=social)](https://github.com/rhinorescuejason-cpu/voice-nle-macros-mcp/stargazers)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![Glama MCP Score](https://glama.ai/mcp/servers/rhinorescuejason-cpu/voice-nle-macros-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/voice-nle-macros-mcp)
 
@@ -86,6 +87,10 @@ This server is listed on Glama for zero-config inspection and automated MCP qual
 <a href="https://glama.ai/mcp/servers/rhinorescuejason-cpu/voice-nle-macros-mcp">
   <img width="380" height="200" src="https://glama.ai/mcp/servers/rhinorescuejason-cpu/voice-nle-macros-mcp/badge" alt="Voice NLE Macros MCP server" />
 </a>
+
+## Support
+
+If `voice-nle-macros-mcp` saved you editing time, please consider giving it a ⭐ on [GitHub](https://github.com/rhinorescuejason-cpu/voice-nle-macros-mcp) — it helps others discover the project!
 
 ## License
 
