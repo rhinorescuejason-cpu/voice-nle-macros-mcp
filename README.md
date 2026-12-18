@@ -1,5 +1,7 @@
 # Voice NLE Macros MCP (`voice-nle-macros-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rhinorescuejason-cpu-voice-nle-macros-mcp-32105918/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rhinorescuejason-cpu-voice-nle-macros-mcp-32105918)
+
 [![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/rhinorescuejason-cpu/voice-nle-macros-mcp?style=social)](https://github.com/rhinorescuejason-cpu/voice-nle-macros-mcp/stargazers)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
